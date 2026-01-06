@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(node -e:*)",
+      "Bash(npx create-expo-app@latest mobile --template blank)",
+      "Bash(npm start:*)",
+      "Bash(taskkill:*)",
+      "Bash(grep:*)",
+      "Bash(if exist .expo rmdir /s /q .expo)",
+      "Bash(if exist android\\\\app\\\\build rmdir /s /q android\\\\app\\\\build)",
+      "Bash(npm uninstall:*)",
+      "Bash(npx expo start:*)",
+      "Bash(curl:*)"
+    ]
+  }
+}
